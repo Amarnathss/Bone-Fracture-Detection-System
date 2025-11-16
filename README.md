@@ -299,25 +299,11 @@ pip install detectron2
 
 ## 👥 Authors
 
-[Your Name/Team Name]
+1. Amarnath S S 
+2. Venkat Koushiik R
+3. Irshad Basha S 
+4. Deepa H R 
 
-## 📞 Support
 
-For issues and questions:
-- Create an issue in the repository
-- Contact: [Your Contact Information]
 
-## 🔮 Future Enhancements
-
-- [ ] Add user authentication and patient management
-- [ ] Implement image history and comparison features
-- [ ] Export analysis reports as PDF
-- [ ] Support for DICOM medical image format
-- [ ] Multi-view X-ray analysis
-- [ ] Integration with hospital PACS systems
-- [ ] Mobile application development
-- [ ] Real-time collaborative diagnosis features
-
----
-
-**Note**: This is a medical imaging research project. Always consult qualified healthcare professionals for actual medical diagnoses.
+**Note**: This is a medical imaging research project developed strictly for academic purposes only. It is not intended for clinical use, medical decision-making, or real-world diagnosis. Always consult qualified healthcare professionals for accurate medical evaluation and diagnosis.
