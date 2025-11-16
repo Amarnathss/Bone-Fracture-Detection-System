@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Model files (too large for GitHub)
+backend/output/model_final.pth
+*.pth
+
+# Dataset files
+backend/data/images/
+backend/data/labels/
+backend/data/test/
+backend/data/train/
+backend/data/valid/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node modules
+node_modules/
